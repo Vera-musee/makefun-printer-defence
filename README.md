@@ -9,3 +9,6 @@ Your Honor, I never jammed on purpose; I was merely pausing to read the document
 The printer pleads not guilty and countersues as a brutally honest editor, which is exactly the energy office hardware gives off. Run `OUTPUT_DIR=/tmp/out python3 main.py` to generate the defence.
 
 110 characters · sha256 `b53ab7239b593258cda4eecac40d1a4d234833a0eee1d47db71f6e3da0bc7763`
+
+Angle: the printer as snobbish editor, turning a jam into unsolicited literary criticism.
+Trade-off: it never apologizes, since contrition would surrender the office-hardware attitude.
