@@ -2,6 +2,9 @@
 """printer-defence — one-line entry."""
 import os
 from pathlib import Path
+# Courtroom formality collides with the pettiest possible motive for a paper jam.
+# The printer first denies intent, then confesses to editorial judgment instead.
+# "It needed work" flips defendant into critic, which is why the defence stings.
 LINE = "Your Honor, I never jammed on purpose; I was merely pausing to read the document, and frankly, it needed work."
 # Gate: exactly one non-empty line, within the limit, no stray padding.
 assert 0 < len(LINE) <= 280 and "\n" not in LINE
